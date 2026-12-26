@@ -1,0 +1,29 @@
+# Runtime data (created next to the executable)
+settings.json
+settings.json.*
+backups/
+known_hosts/
+known_hosts.legacy
+known_hosts.legacy.*
+*.known_hosts
+*.known_hosts.*
+
+# Build output
+*.exe
+*.spec
+build/
+dist/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ruff_cache/
+.pytest_cache/
+
+# Editors / OS
+.idea/
+.vscode/
+Thumbs.db
+.DS_Store
